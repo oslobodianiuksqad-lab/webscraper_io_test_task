@@ -2,7 +2,7 @@
 ## Матеріали ручного тестування (Manual QA)
 
 Артефакти та чеклісти для ручного тестування знаходяться в директорії:
-[`/manual-qa`](./manual-qa)** (або шлях до твого файлу)
+[`/manual-task`]
 
 
 # QA Automation: Playwright + TypeScript
